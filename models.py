@@ -15,6 +15,8 @@ class ItemCategory(Enum):
     ELECTRONICS = "electronics"
     APPAREL = "apparel"
     HARDWARE = "hardware"
+    FURNITURE = "furniture"
+    DECORATION = "decoration"
 
 @dataclass
 class StockBatch:
